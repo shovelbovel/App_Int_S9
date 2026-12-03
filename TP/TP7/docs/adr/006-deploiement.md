@@ -1,6 +1,6 @@
 # ADR 006 : déployer MaintAI par une image publiée sur un tag et un modèle venu de la CI
 
-Date : 03/12/2026 · Auteurs : [noms]
+Date : 03/12/2026 · Auteurs : Chouaib Iktache
 
 ## Contexte
 Le chef de projet veut que la version en service soit une version testée, et qu'on puisse revenir à la précédente en une minute. Le PC de déploiement n'a ni Python ni le code : seulement Docker.

@@ -1,6 +1,6 @@
 # Compte rendu · TP7 : intégration continue, surveillance et déploiement
 
-**Groupe :** …  ·  **Membres :** …  ·  **Date :** 03/12/2026
+**Groupe :** …  ·  **Membres :** Chouaib Iktache  ·  **Date :** 03/12/2026
 
 > Les parties marquées **[à compléter]** se remplissent avec les sorties obtenues sur le PC de déploiement.
 
